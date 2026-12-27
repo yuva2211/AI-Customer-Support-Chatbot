@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Customer Support Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h2>🤖 AI Customer Support</h2>
+            <p>Your Smart Customer Assistance</p>
+            <span class="status">● Online</span>
+        </div>
+
+        <div class="quick-options">
+            <button onclick="quickMessage('Hello')">Greeting</button>
+            <button onclick="quickMessage('Where is my order?')">Track Order</button>
+            <button onclick="quickMessage('Return policy')">Returns</button>
+            <button onclick="quickMessage('Payment methods')">Payments</button>
+        </div>
+
+        <div id="chat-box" class="chat-box">
+
+            <div class="bot-message">
+                Hello! Welcome to our AI Customer Support.
+                <br><br>
+                How can I help you today?
+            </div>
+
+        </div>
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Type your message..."
+                autocomplete="off"
+            >
+
+            <button onclick="sendMessage()">Send</button>
+
+        </div>
+
+        <div class="footer">
+            Powered by Python, Flask & NLP
+            <br><br>
+            <a href="/admin">Admin Dashboard</a> |
+            <a href="/history">Chat History</a>
+        </div>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>

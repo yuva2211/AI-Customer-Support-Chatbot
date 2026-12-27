@@ -1,0 +1,64 @@
+
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "How are you?"
+      ],
+      "responses": [
+        "Hello! Welcome to our customer support.",
+        "Hi! How can I help you today?"
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "Where is my order?",
+        "Track my order",
+        "Order status",
+        "When will my order arrive?"
+      ],
+      "responses": [
+        "Please provide your order ID to check the status."
+      ]
+    },
+    {
+      "tag": "return_policy",
+      "patterns": [
+        "What is your return policy?",
+        "Can I return my product?",
+        "How many days for return?"
+      ],
+      "responses": [
+        "Our sample return policy allows returns within 7 days, subject to eligibility."
+      ]
+    },
+    {
+      "tag": "payment",
+      "patterns": [
+        "What payment methods are available?",
+        "Can I pay online?",
+        "Payment options"
+      ],
+      "responses": [
+        "Please check the payment options available at checkout."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you"
+      ],
+      "responses": [
+        "Thank you for contacting us. Have a great day!"
+      ]
+    }
+  ]
+}

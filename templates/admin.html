@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h2>Admin Dashboard</h2>
+            <p>Customer Order Management</p>
+        </div>
+
+        <div style="padding: 20px;">
+
+            <h3>All Customer Orders</h3>
+
+            <br>
+
+            <table border="1" cellpadding="10"
+                   cellspacing="0" width="100%">
+
+                <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Product</th>
+                    <th>Status</th>
+                </tr>
+
+                {% for order in orders %}
+
+                <tr>
+                    <td>{{ order[0] }}</td>
+                    <td>{{ order[1] }}</td>
+                    <td>{{ order[2] }}</td>
+                    <td>{{ order[3] }}</td>
+                </tr>
+
+                {% endfor %}
+
+            </table>
+
+            <br>
+
+            <a href="/">Back to Chatbot</a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
